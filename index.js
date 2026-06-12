@@ -5,9 +5,9 @@ const fetch = require('node-fetch');
 //  CONFIG — fill these in before running
 // ============================================
 const config = {
-  token: 'YOUR_BOT_TOKEN',           BOT_TOKEN
-  channelId: 'YOUR_CHANNEL_ID',      CHANNEL_ID
-  checkInterval: 5 * 60 * 1000,      // 5 minutes in ms
+  token: process.env.BOT_TOKEN,
+  channelId: process.env.CHANNEL_ID,
+  checkInterval: 5 * 60 * 1000,
 
   // Add items you want EXTRA @here pings for (rare items)
   watchList: [
