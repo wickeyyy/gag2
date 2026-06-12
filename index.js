@@ -19,7 +19,7 @@ const config = {
   ],
 
   // API endpoint — swap to GAG2 endpoint when available
-  apiUrl: 'https://growagardenapi.vercel.app/api/stock/GetStock',
+  apiUrl: 'https://gagapi.onrender.com/stock',
 };
 // ============================================
 
